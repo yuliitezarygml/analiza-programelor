@@ -1,0 +1,24 @@
+# depslib dependency file v1.0
+1775633039 source:d:\vis\pr05vis\liste.cpp
+	<iostream>
+	<stdio.h>
+	<string.h>
+	<conio.h>
+	"vstudent.h"
+
+1775028607 source:d:\vis\pr05vis\main.cpp
+	<iostream>
+
+1775030062 source:d:\vis\pr05vis\service.cpp
+	<iostream>
+	<stdio.h>
+
+1775632823 source:d:\vis\pr05vis\actual.cpp
+	<iostream>
+	<stdio.h>
+	<string.h>
+	<conio.h>
+	"vstudent.h"
+
+1775028609 d:\vis\pr05vis\vstudent.h
+

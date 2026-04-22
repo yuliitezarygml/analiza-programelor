@@ -1,0 +1,101 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Lab5",
+      "type": "shell",
+      "command": "C:/Users/yuliitezary/AppData/Local/Microsoft/WinGet/Packages/BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe/mingw64/bin/g++.exe",
+      "args": [
+        "-g",
+        "main.cpp",
+        "-o",
+        "lab5.exe"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/lab5"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "Build & Run Lab5",
+      "type": "shell",
+      "command": "C:/Users/yuliitezary/AppData/Local/Microsoft/WinGet/Packages/BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe/mingw64/bin/g++.exe",
+      "args": [
+        "-g",
+        "main.cpp",
+        "-o",
+        "lab5.exe"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/lab5"
+      },
+      "group": "build",
+      "problemMatcher": ["$gcc"],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      },
+      "dependsOn": [],
+      "isBackground": false
+    },
+    {
+      "label": "Run Lab5",
+      "type": "shell",
+      "command": "./lab5.exe",
+      "options": {
+        "cwd": "${workspaceFolder}/lab5"
+      },
+      "group": "none",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      },
+      "dependsOn": "Build Lab5"
+    },
+    {
+      "label": "Build",
+      "type": "shell",
+      "command": "C:/Users/yuliitezary/AppData/Local/Microsoft/WinGet/Packages/BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe/mingw64/bin/g++.exe",
+      "args": [
+        "-g",
+        "${file}",
+        "-o",
+        "${fileDirname}/${fileBasenameNoExtension}.exe"
+      ],
+      "group": "build",
+      "problemMatcher": ["$gcc"],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "Build & Run",
+      "type": "shell",
+      "command": "C:/Users/yuliitezary/AppData/Local/Microsoft/WinGet/Packages/BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe/mingw64/bin/g++.exe",
+      "args": [
+        "-g",
+        "${file}",
+        "-o",
+        "${fileDirname}/${fileBasenameNoExtension}.exe",
+        "&&",
+        "${fileDirname}/${fileBasenameNoExtension}.exe"
+      ],
+      "group": "build",
+      "problemMatcher": ["$gcc"],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    }
+  ]
+}

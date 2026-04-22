@@ -1,0 +1,8 @@
+// 18. Se dau 10 loturi de pamint (soci) si 10 luni de nastere a proprietarului.
+// Sa se elaboreze un program care citeste, afiseaza si prelucreaza datele
+// despre loturi de pamint folosind fisiere binare:
+// - Creare/Afisare/Adaugare/Modificare a fisierului binar
+// - Sortare dupa arie si dupa nume
+// - Calcularea valorii medii a ariei
+// - Listarea loturilor dupa diferite criterii (aria > medie, luna nastere, min/max)
+// Tema: Loturi de pamint. Varianta 18. Elaborat de Terentii Iulian.

@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -NoProfile -Command \"Test-Path 'C:\\\\mingw64'; Test-Path 'C:\\\\msys64'; Test-Path 'C:\\\\TDM-GCC-64'; Test-Path 'C:\\\\mingw'\")",
+      "Bash(powershell -NoProfile -Command ':*)",
+      "Bash(powershell -NoProfile -Command \"python --version 2>&1; python3 --version 2>&1\")",
+      "Bash(python -c \"import pypdf; print\\('ok'\\)\")",
+      "Bash(python -m pip install pypdf -q)",
+      "Bash(python -c ':*)",
+      "Bash(\"C:/Users/yuliitezary/AppData/Local/Microsoft/WinGet/Packages/BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe/mingw64/bin/g++.exe\" -g -std=c++17 main.cpp actual.cpp service.cpp -o program.exe)",
+      "Bash(g++ -g -std=c++17 main.cpp actual.cpp service.cpp -o program.exe)",
+      "Bash(cp c:/Users/yuliitezary/Desktop/analiza-programelor/lab5-codeblock/main.cpp c:/Users/yuliitezary/Desktop/analiza-programelor/lab5/)",
+      "Bash(cp c:/Users/yuliitezary/Desktop/analiza-programelor/lab5-codeblock/actual.cpp c:/Users/yuliitezary/Desktop/analiza-programelor/lab5/)",
+      "Bash(cp c:/Users/yuliitezary/Desktop/analiza-programelor/lab5-codeblock/service.cpp c:/Users/yuliitezary/Desktop/analiza-programelor/lab5/)",
+      "Bash(cp c:/Users/yuliitezary/Desktop/analiza-programelor/lab5-codeblock/vstudent.h c:/Users/yuliitezary/Desktop/analiza-programelor/lab5/)",
+      "Bash(cp c:/Users/yuliitezary/Desktop/analiza-programelor/lab5-codeblock/vstudent1.txt c:/Users/yuliitezary/Desktop/analiza-programelor/lab5/)",
+      "Bash(\"C:/Users/yuliitezary/AppData/Local/Microsoft/WinGet/Packages/BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe/mingw64/bin/g++.exe\" -g main.cpp actual.cpp service.cpp -o lab5.exe)",
+      "Bash(git -C c:/Users/yuliitezary/Desktop/analiza-programelor log --all --oneline -- \"bp2-lab3/*\")",
+      "Bash(git -C c:/Users/yuliitezary/Desktop/analiza-programelor show HEAD:bp2-lab3/Bp2-Lab3-ex14.cpp)",
+      "Bash(\"C:/Users/yuliitezary/AppData/Local/Microsoft/WinGet/Packages/BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe/mingw64/bin/g++.exe\" -g lab3.cpp -o lab3.exe)",
+      "Bash(./main.exe)",
+      "Bash(printf '1\\\\n2\\\\n7\\\\n8\\\\n9\\\\n3\\\\n10\\\\n11\\\\n12\\\\n5\\\\n2\\\\n6\\\\n2\\\\n4\\\\n101\\\\n55\\\\n2\\\\n0\\\\n')",
+      "Bash(echo \"EXIT CODE: $?\")",
+      "Bash(\"C:/Users/yuliitezary/AppData/Local/Microsoft/WinGet/Packages/BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe/mingw64/bin/g++.exe\" -g -Wall -Wextra main.cpp -o lab5.exe)",
+      "Bash(\"C:/Users/yuliitezary/AppData/Local/Microsoft/WinGet/Packages/BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe/mingw64/bin/g++.exe\" -g main.cpp -o main.exe)",
+      "Bash(mv vangajat.h vlot.h)",
+      "Bash(mv vangajat.txt loturi.txt)"
+    ]
+  }
+}

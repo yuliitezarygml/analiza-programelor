@@ -1,0 +1,8 @@
+101 Antonov Alexandr 10 01 2005 1 9.50
+102 Antosencov Alexandr 10 01 2005 2 9.50
+301 Calaras Alexandr 10 01 2005 1 9.50
+201 Chilat Alexandr 10 01 2005 1 9.50
+121 Frant Alexandr 10 05 2005 1 9.50
+131 Gorea Alexandr 10 01 2005 1 9.50
+141 Grecica Alexandr 10 01 2005 2 9.50
+151 Iasciuc Alexandr 10 01 2005 2 9.50

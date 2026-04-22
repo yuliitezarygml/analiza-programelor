@@ -1,0 +1,6 @@
+{
+  "c-cpp-compile-run.cpp-compiler": "C:\\Users\\yuliitezary\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\g++.exe",
+  "c-cpp-compile-run.c-compiler": "C:\\Users\\yuliitezary\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe",
+  "c-cpp-compile-run.cpp-flags": "-g -std=c++17",
+  "c-cpp-compile-run.run-in-external-terminal": true
+}
